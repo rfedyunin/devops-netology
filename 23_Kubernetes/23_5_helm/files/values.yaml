@@ -1,0 +1,26 @@
+# Общие настройки
+nameOverride: ""
+fullnameOverride: ""
+
+# Компонент 1: web (Deployment + Service)
+web:
+  replicaCount: 1
+  image:
+    repository: nginx
+    tag: "1.27"
+    pullPolicy: IfNotPresent
+  service:
+    type: ClusterIP
+    port: 80
+  resources: {}
+
+# Компонент 2: worker (Deployment)
+worker:
+  replicaCount: 1
+  image:
+    repository: busybox
+    tag: "1.36"
+    pullPolicy: IfNotPresent
+  command: ["/bin/sh", "-c"]
+  args: ["while true; do echo \"$(date) worker is alive\"; sleep 30; done"]
+  resources: {}
