@@ -27,6 +27,9 @@
 ![img_5](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_5_helm/img/23_5_5.jpg)
 
 Ссылка: [Chart](./files/Chart.yaml)
+
 Ссылка: [deployment](./files/deployment.yaml)
+
 Ссылка: [service](./files/service.yaml)
+
 Ссылка: [values](./files/values.yaml)
