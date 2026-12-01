@@ -38,6 +38,7 @@
 ![img_7](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_2_22.jpg)
 
 3. Продемонстрировать, что контейнер multitool может читать данные из файла в смонтированной директории, в который busybox записывает данные каждые 5 секунд.
+
 ![img_8](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_33.jpg)
 ![img_9](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_333.jpg)
 ![img_10](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_3333.jpg)
