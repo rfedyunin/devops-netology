@@ -26,7 +26,7 @@
 
 Ссылка: [deployment](./files/deployment.yaml)
 
-![img_1](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_4_1.jpg)
+![img_1](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_4_app/img/23_4_1.jpg)
 
 
 
@@ -57,7 +57,7 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
 
 Ссылка: [ingress-tls](./files/ingress-tls.yaml)
 
-![img_2](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_4_2.jpg)
+![img_2](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_4_app/img/23_4_2.jpg)
 
 
 
@@ -93,5 +93,5 @@ openssl x509 -req -in developer.csr -CA {CA серт вашего кластер
 
 Ссылка: [rolebinding-developer](./files/rolebinding-developer.yaml)
 
-![img_3](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_4_3.jpg)
-![img_4](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_3_storage_in_k8s/img/23_4_4.jpg)
+![img_3](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_4_app/img/23_4_3.jpg)
+![img_4](https://github.com/rfedyunin/devops-netology/blob/main/23_Kubernetes/23_4_app/img/23_4_4.jpg)
