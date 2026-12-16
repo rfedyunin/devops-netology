@@ -1,0 +1,5 @@
+resource "yandex_kms_symmetric_key" "bucket_key" {
+  name              = "bucket-encryption-key"
+  description       = "KMS key for Object Storage bucket encryption"
+  default_algorithm = "AES_256"
+}

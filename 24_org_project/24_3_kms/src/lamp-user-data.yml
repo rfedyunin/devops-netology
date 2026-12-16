@@ -1,0 +1,21 @@
+#cloud-config
+users:
+  - name: user
+    groups: sudo
+    shell: /bin/bash
+    sudo: ["ALL=(ALL) NOPASSWD:ALL"]
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBEQzWh56sCQbkj5rL/PbYZR3zugfNay/GUClxZbxeGC ruslan@Asus-PC
+write_files:
+  - path: /var/www/html/index.html
+    content: |
+      <!DOCTYPE html>
+      <html>
+      <head><title>LAMP Instance Group</title></head>
+      <body>
+        <h1>Привет из Instance Group!</h1>
+        <p>Картинка из Object Storage:</p>
+        <img src="https://storage.yandexcloud.net/rfedyunin-2026/cat_hack.jpg" alt="cat" width="600">
+      </body>
+      </html>
+    permissions: '0644'
